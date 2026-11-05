@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Lists of Gifts</title>
+<style>
+  :root {
+    --bg: #faf6f0;
+    --text: #2a2420;
+    --muted: #6b6258;
+    --accent: #9c3b4e;
+    --border: #e4dcd0;
+    --card: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #1c1713;
+      --text: #f0ebe3;
+      --muted: #b3a89a;
+      --accent: #e08a9a;
+      --border: #3a322a;
+      --card: #252019;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #1c1713;
+    --text: #f0ebe3;
+    --muted: #b3a89a;
+    --accent: #e08a9a;
+    --border: #3a322a;
+    --card: #252019;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  .wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 48px 16px 96px;
+  }
+  header {
+    margin-bottom: 40px;
+  }
+  .eyebrow {
+    color: var(--accent);
+    font-weight: 600;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-bottom: 8px;
+  }
+  h1 {
+    font-size: 1.9rem;
+    margin: 0 0 8px;
+  }
+  .meta {
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+  h2 {
+    font-size: 1.2rem;
+    margin: 40px 0 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+  }
+  h3 {
+    font-size: 1rem;
+    margin: 20px 0 8px;
+  }
+  p, li {
+    font-size: 0.98rem;
+  }
+  ul {
+    padding-left: 1.2rem;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin: 16px 0;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0;
+    font-size: 0.92rem;
+  }
+  th, td {
+    text-align: left;
+    padding: 8px 10px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  th {
+    color: var(--muted);
+    font-weight: 600;
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  a {
+    color: var(--accent);
+  }
+  .contact {
+    display: inline-block;
+    margin-top: 4px;
+    font-weight: 600;
+  }
+  footer {
+    margin-top: 56px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Lists of Gifts</div>
+    <h1>Privacy Policy</h1>
+    <div class="meta">Last updated: November 5, 2026 · Published by Erlach Consulting</div>
+  </header>
+
+  <p>
+    This policy explains what data the Lists of Gifts Android app ("the App", "we", "us") collects,
+    how it is used, and the choices you have. The App is developed and operated by
+    <strong>Erlach Consulting</strong>.
+  </p>
+
+  <h2>What data we collect</h2>
+
+  <h3>Account data</h3>
+  <ul>
+    <li><strong>Email address</strong> — required to create an account and sign in.</li>
+    <li><strong>Password</strong> — handled entirely by Firebase Authentication; we never see or store it in readable form.</li>
+    <li><strong>Display name</strong> — optional, set by you in your profile.</li>
+  </ul>
+
+  <h3>Content you create</h3>
+  <ul>
+    <li>Gift list titles, items (name, cost, store, category), and optional event dates.</li>
+    <li>Photos you choose to attach to a list item, uploaded to our cloud storage.</li>
+    <li>Whether an item has been marked as purchased. By design, this is visible only to people
+      you've shared the list with as editors — never to the list's owner, so a gift stays a surprise.</li>
+  </ul>
+
+  <h3>Sharing data</h3>
+  <ul>
+    <li>Email addresses of people you invite to a shared list.</li>
+    <li>Stores and contacts you've saved for faster reuse when adding items or inviting people.</li>
+  </ul>
+
+  <h3>Technical and diagnostic data</h3>
+  <ul>
+    <li>A push-notification token for your device, used to notify you about updates to lists you're part of. You can turn notifications off in the app's Profile screen.</li>
+    <li>Crash reports and diagnostic logs (crash stack traces, device model, OS version, app version) via Firebase Crashlytics, so we can find and fix bugs.</li>
+    <li>Basic usage events (e.g. a list was created, an item was marked purchased, an invite was sent, an account was deleted) via Firebase Analytics. These events do not include your email, list contents, or any other personal data.</li>
+  </ul>
+
+  <h2>How we use this data</h2>
+  <p>
+    Data is used only to provide and maintain the App's functionality: creating and sharing gift
+    lists, syncing data across your devices, sending notifications you've opted into, keeping your
+    account secure, diagnosing crashes, and understanding in aggregate which features are used.
+    We do not use your data for advertising, and we do not sell or rent your data to third parties.
+  </p>
+
+  <h2>Who processes this data</h2>
+  <p>
+    All backend infrastructure is provided by <strong>Google Firebase</strong> (Google LLC), including
+    Authentication, the Firestore database, Cloud Storage, Cloud Functions, Cloud Messaging,
+    Crashlytics, and Analytics. Google processes this data on our behalf under its own data
+    processing and privacy terms — see
+    <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.
+    We do not use any advertising networks or share data with them.
+  </p>
+
+  <h2>Data retention and deletion</h2>
+  <p>
+    You can permanently delete your account at any time from <strong>Profile → Delete account</strong>
+    in the app. This immediately and permanently deletes:
+  </p>
+  <ul>
+    <li>Your account and profile information,</li>
+    <li>Every list you own, including its items and any uploaded photos,</li>
+    <li>Your membership on any lists shared with you by others.</li>
+  </ul>
+  <p>This action cannot be undone. You can also reach out using the contact details below to request deletion or correction of your data.</p>
+
+  <h2>Your rights</h2>
+  <p>
+    Depending on where you live, you may have rights to access, correct, export, or delete your
+    personal data, and to object to or restrict certain processing. Most of these can be done
+    directly in the app (editing your profile, or deleting your account). For anything else, or if
+    you are in the European Economic Area and wish to lodge a complaint with your local data
+    protection authority, you can also contact us directly.
+  </p>
+
+  <h2>Children's privacy</h2>
+  <p>
+    The App is not directed at children under 13, and we do not knowingly collect personal data
+    from children under 13. If you believe a child has provided us with personal data, please
+    contact us and we will remove it.
+  </p>
+
+  <h2>Security</h2>
+  <p>
+    Access to your data is restricted by server-side rules that only permit a list's owner and the
+    people it's been shared with to read or write it — for example, an item's purchased status is
+    technically inaccessible to the list's owner, not just hidden in the interface.
+  </p>
+
+  <h2>Changes to this policy</h2>
+  <p>
+    We may update this policy from time to time. The "Last updated" date above reflects the most
+    recent revision. Material changes will be communicated in the app or by email where appropriate.
+  </p>
+
+  <h2>Contact</h2>
+  <div class="card">
+    <div>Erlach Consulting</div>
+    <a class="contact" href="mailto:info@erlach.io">info@erlach.io</a>
+  </div>
+
+  <footer>
+    Lists of Gifts — Privacy Policy · Erlach Consulting
+  </footer>
+</div>
+</body>
+</html>
